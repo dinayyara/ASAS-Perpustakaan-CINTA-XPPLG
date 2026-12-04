@@ -36,4 +36,4 @@ https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/ca7765f3f810cd16
 https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/fc83ed0532ae904db4e93de0ad424bd30dc2229b/USECASE.png
 
 ## Output
-![](output-py.png)
+https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/e30de0f45e6e3714a23ff1d7ce9a0eee6df52fb8/OuputUASpertama.png
