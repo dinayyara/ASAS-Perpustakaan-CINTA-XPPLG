@@ -33,7 +33,7 @@ https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/960a39745a99df84
 https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/ca7765f3f810cd16ab64c5e58626a79bfcb42369/KembalikanBuku-FIGMA.png
 
 ## USE CASE DIAGRAM
-![](use-case.png)
+https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/fc83ed0532ae904db4e93de0ad424bd30dc2229b/USECASE.png
 
 ## Output
 ![](output-py.png)
