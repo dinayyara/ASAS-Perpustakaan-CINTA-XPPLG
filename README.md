@@ -28,7 +28,7 @@ https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/430aa236d92a08b0
 ### Hapus data buku
 https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/d2b434517b2ebea4c38e2666d942ce8b83aeb01c/HapusDataBuku-FIGMA.png
 ### Peminjaman buku
-![](Screenshot-2026-12-02-112603.png)
+https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/819de471f6c24397149b0a12bfb56d4f055aac6f/TambahBuku-FIGMA.png
 ### Pengembaliaan buku
 https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/ca7765f3f810cd16ab64c5e58626a79bfcb42369/KembalikanBuku-FIGMA.png
 
