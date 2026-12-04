@@ -22,7 +22,7 @@ Aplikasi Perpustakaan Mini adalah program berbasis terminal sederhana untuk menc
 ### Menu Utama
 https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/236497c01642947f481562a7def5aaf57e255dc4/MenuUtama-FIGMA.png
 ### Tambah data buku
-![](Screenshot-2026-12-02-112258.png)
+https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/819de471f6c24397149b0a12bfb56d4f055aac6f/TambahBuku-FIGMA.png
 ### Ubah data buku
 https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/430aa236d92a08b0acd2a11f2856673972993fa8/KeluarMenu-FIGMA.png
 ### Hapus data buku
