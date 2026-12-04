@@ -30,7 +30,7 @@ https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/236497c01642947f
 ### Peminjaman buku
 ![](Screenshot-2026-12-02-112603.png)
 ### Pengembaliaan buku
-![](Screenshot-2026-12-02-112618.png)
+https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/ca7765f3f810cd16ab64c5e58626a79bfcb42369/KembalikanBuku-FIGMA.png
 
 ## USE CASE DIAGRAM
 ![](use-case.png)
