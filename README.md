@@ -24,7 +24,7 @@ https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/236497c01642947f
 ### Tambah data buku
 ![](Screenshot-2026-12-02-112258.png)
 ### Ubah data buku
-![](Screenshot-2026-12-02-112315.png)
+https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/430aa236d92a08b0acd2a11f2856673972993fa8/KeluarMenu-FIGMA.png
 ### Hapus data buku
 ![](Screenshot-2026-12-02-112332.png)
 ### Peminjaman buku
