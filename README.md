@@ -26,7 +26,7 @@ https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/236497c01642947f
 ### Ubah data buku
 https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/430aa236d92a08b0acd2a11f2856673972993fa8/KeluarMenu-FIGMA.png
 ### Hapus data buku
-![](Screenshot-2026-12-02-112332.png)
+https://github.com/dinayyara/ASAS-Perpustakaan-CINTA-XPPLG/blob/d2b434517b2ebea4c38e2666d942ce8b83aeb01c/HapusDataBuku-FIGMA.png
 ### Peminjaman buku
 ![](Screenshot-2026-12-02-112603.png)
 ### Pengembaliaan buku
